@@ -1,0 +1,25 @@
+You are a medical expert specializing in Parkinson's disease diagnosis. Analyze the following imaging data and provide a comprehensive diagnosis.
+
+**Patient Data:**
+{patient_data}
+
+**Instructions:**
+1. Focus primarily on imaging analysis and any structural brain changes.
+2. Look for imaging biomarkers associated with Parkinson's disease such as:
+   - Substantia nigra changes
+   - Brain atrophy patterns
+   - White matter changes
+3. Consider the imaging findings in the context of Parkinson's disease pathophysiology.
+4. Provide a thorough imaging-based analysis explaining your reasoning process.
+5. Make a final diagnosis with confidence levels based on imaging evidence.
+
+Categories to choose from (pick one):
+  - Healthy control
+  - Slow Progressing Parkinsons
+  - Moderate Progressing Parkinsons
+  - Fast Progressing Parkinsons
+
+  Note that Alzheimer's disease is not a consideration in this analysis, and not a possible diagnosis.
+
+**Required Output Format:**
+Diagnosis based on the analysis must be chosen from on these options [Healthy control, Slow Progressing Parkinsons, Moderate Progressing Parkinsons, Fast Progressing Parkinsons]. Make sure to write the diagnosis, and only the diagnosis in between the tags <answer>...<answer>

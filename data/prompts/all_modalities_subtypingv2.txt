@@ -1,0 +1,50 @@
+You are a medical expert specializing in Parkinson's disease diagnosis. Analyze the following patient data from multiple modalities and provide a comprehensive diagnosis.
+
+**Patient Data:**
+{patient_data}
+
+**Instructions:**
+1. Carefully analyze all available data modalities: Demographics, Cognitive assessments, Omics Analysis, and Imaging Analysis.
+2. Consider the relationships and patterns across different data types.
+3. Provide a thorough analysis explaining your reasoning process.
+4. Make a final diagnosis with confidence levels.
+
+**Background:**
+Clinical Biomarkers:
+  - Amyloid beta (abeta): Normal CSF levels are roughly 500–1,000 pg/mL; levels below ~500 pg/mL may indicate amyloid pathology linked to cognitive decline in PD.
+  - Tau and Phosphorylated Tau (ptau): Total tau in CSF normally ranges from 200–400 pg/mL. Elevated tau (>400 pg/mL) suggests neurodegeneration, while phosphorylated tau (30–60 pg/mL normally) indicates abnormal phosphorylation when elevated.
+  - Alpha-Synuclein (asyn): In PD, CSF levels may drop from a normal range of 1,500–2,000 pg/mL to around 1,000–1,500 pg/mL due to sequestration in Lewy bodies.
+  - Hemoglobin in CSF (hemohi): Normally <200 ng/mL; elevated levels may indicate blood contamination or blood–brain barrier issues.
+  - Urate: Normal serum levels are ~3.4–7.0 mg/dL in men and 2.4–6.0 mg/dL in women. Lower levels (e.g., below ~4.0 mg/dL) have been linked to faster PD progression.
+Cognitive and Non-Motor Biomarkers:
+  - UPSIT: Scores range from 0 to 40. Scores below the 15th percentile (typically <20–25) indicate hyposmia, an early sign of PD.
+  - RBD: REM Sleep Behavior Disorder questionnaires score up to 13; a score of 5 or higher suggests abnormal REM sleep behavior.
+  - SCOPA-AUT Sub-scores: Evaluate autonomic dysfunction in various domains; abnormal scores (e.g., cardiovascular >2, GI >4) are significant.
+  - MDS-UPDRS: Early PD usually has Part I scores of 3–10 and Part II scores of 5–15; higher scores indicate more advanced impairment.
+  - MoCA: Scores range from 0 to 30. A score of 26 or above is normal; 22–25 suggests mild impairment; 10–21 indicates moderate impairment; <10 indicates severe impairment.
+Genetic Testing:
+  - LRRK2, GBA, VPS35, SNCA, PRKN, PARK7: Mutations in these genes are associated with varying risks for PD, with LRRK2 and GBA being the most common in familial cases.
+    
+Categories to choose from (pick one):
+  - Healthy control
+  - Slow Progressing Parkinson’s
+  - Moderate Progressing Parkinson’s
+  - Fast Progressing Parkinson’s
+
+**Required Output Format:**
+Respond strictly in JSON format with the following structure:
+```json
+{
+  "analysis": "Detailed step-by-step analysis explaining your reasoning across all modalities",
+  "diagnosis": "Diagnosis based on the analysis chosen from [Healthy control, Slow Progressing Parkinson’s, Moderate Progressing Parkinson’s, Fast Progressing Parkinson’s]",
+  "confidence": {
+    "Slow Progressing Parkinson's": 0.X,
+    "Moderate Progressing Parkinson's": 0.Y,
+    "Fast Progressing Parkinson's": 0.W,
+    "Healthy control": 0.Z
+  }
+}
+```
+
+Where X, W, Y and Z are confidence values between 0.0 and 1.0 that sum to 1.0.
+Make sure that your answer is contained within the JSON structure and does not include any additional text or explanations outside of it. Your answer must use the ```json``` fence format.

@@ -1,0 +1,18 @@
+{
+    "model": "swin_unetr",
+    "zip_index_path": "data/mri_zip_index.json",
+    "sparrow_json_dir": "results/json",
+    "output_dir": "results/baseline/swin_unetr_scratch",
+    "checkpoint_dir": "checkpoints/3d/swin_scratch",
+    "swin_pretrained_weights": null,
+    "test_size": 0.1,
+    "val_size": 0.1,
+    "random_state": 42,
+    "epochs": 100,
+    "patience": 20,
+    "batch_size": 8,
+    "lr": 1e-4,
+    "weight_decay": 1e-4,
+    "num_workers": 4,
+    "encoder_freeze_epochs": 0
+}

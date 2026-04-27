@@ -1,0 +1,34 @@
+{
+    "input_dir": "/path/to/sparrow/results/json",
+    "output_dir": "/path/to/sparrow/results/tricoat_benchmark",
+    "test_size": 0.2,
+    "val_size": 0.1,
+    "random_state": 42,
+    "batch_size": 64,
+    "gpu_nums": null,
+    "num_gpus_avail": 1,
+    "run_config": {
+      "lr": 0.0005,
+      "epochs": 50,
+      "units": 128,
+      "num_layers_single_mod": 2,
+      "num_layers_joint": 1,
+      "d_model": 64,
+      "nhead": 4,
+      "dim_feedforward": 256,
+      "dropout_tf": 0.1,
+      "dropout_fc": 0.3,
+      "layer_norm_eps": 1e-5,
+      "activation": "relu",
+      "maxpool_flag": false
+    },
+    "selection_metric": "val_auc",
+    "grid": {
+      "lr": [1e-4, 5e-4, 1e-3],
+      "epochs": [50, 100],
+      "d_model": [64, 128],
+      "nhead": [2, 4],
+      "dropout_tf": [0.0, 0.1],
+      "dropout_fc": [0.2, 0.4]
+    }
+  }

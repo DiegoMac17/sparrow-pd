@@ -1,0 +1,30 @@
+{
+  "mode": "rl",
+  "model_name": "deepseek-Qwen3-8B",
+  "input_dir": "/path/to/sparrow/results/json",
+  "output_dir": "/path/to/sparrow/results/rl/qwen3_8b_rl_long_e5_new_promptv4/inference_results",
+  "checkpoint_path": "/path/to/sparrow/results/rl/qwen3_8b_rl_long_e5_new_promptv4",
+  "prompt_template_name": "all_modalities_subtypingv4_with_rag.txt",
+  "num_gpus_avail": 4,
+  "gpu_nums": null,
+  "eval": false,
+  "eval_only": true,
+  "test_size": 0.1,
+  "val_size": 0.1,
+  "random_state": 42,
+  "run_config": {
+    "batch_size": 4,
+    "learning_rate": 1e-5,
+    "epochs": 1,
+    "max_prompt_length": 1024,
+    "max_completion_len": 512,
+    "num_generations": 4,
+    "reward_weights": [0.8, 0.2],
+    "logging_steps": 10
+  },
+  "eval_config": {
+    "batch_size": 4,
+    "max_new_tokens": 2048,
+    "temperature": 0.1
+  }
+}

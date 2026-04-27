@@ -1,0 +1,13 @@
+{
+    "mode": "benchmark_ml",
+    "bench_model": "ML",
+    "input_dir": "/path/to/sparrow/results/json",
+    "output_dir": "/path/to/sparrow/results/benchmark_ml",
+    "num_gpus_avail": 0,
+    "gpu_nums": null,
+    "eval": false,
+    "eval_only": false,
+    "--benchmark": true,
+    "test_size": 0.1,
+    "val_size": 0.1
+  }

@@ -1,0 +1,39 @@
+# Tests (local only, not part of the public release)
+tests/
+
+# Test runner and outputs (contain server-specific paths)
+run_tests.sh
+sparrow_tests_*.out
+sparrow_tests_*.err
+
+# pytest config (references test directory excluded above)
+pytest.ini
+
+# Python cache
+__pycache__/
+*.py[cod]
+*.pyo
+.pytest_cache/
+
+# Checkpoints and model weights
+checkpoints/
+*.pt
+*.bin
+*.safetensors
+
+# Results and outputs
+results/
+*.csv
+
+# Jupyter notebooks
+*.ipynb
+.ipynb_checkpoints/
+
+# Environment
+.env
+*.egg-info/
+dist/
+build/
+
+# OS
+.DS_Store

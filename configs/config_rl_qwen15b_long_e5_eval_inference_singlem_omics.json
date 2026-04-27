@@ -1,0 +1,31 @@
+{
+  "mode": "rl",
+  "model_name": "deepseek-Qwen2.5-1.5B",
+  "input_dir": "/path/to/sparrow/results/json",
+  "output_dir": "/path/to/sparrow/results/rl/qwen_15b_rl_long_e5_new_prompt_noappost_singlem_omics",
+  "checkpoint_path": "/path/to/sparrow/results/rl/qwen_15b_rl_long_e5_new_prompt_noappost",
+  "prompt_template_name":"genomics_only_standard.txt",
+  "single_modality": "genomics",
+  "num_gpus_avail": 2,
+  "gpu_nums": null,
+  "eval": false,
+  "eval_only": true,
+  "test_size": 0.1,
+  "val_size": 0.1,
+  "run_config": {
+    "batch_size": 8,
+    "learning_rate": 1e-5,
+    "epochs": 3,
+    "_comment": "This section is RL training specific",
+    "max_prompt_length": 1024,
+    "max_completion_len": 1024,
+    "num_generations": 8,
+    "reward_weights": [0.8, 0.2],
+    "logging_steps": 10
+  },
+  "eval_config": {
+      "batch_size": 4,
+      "max_new_tokens": 2048,
+      "temperature": 0.1
+  }
+}

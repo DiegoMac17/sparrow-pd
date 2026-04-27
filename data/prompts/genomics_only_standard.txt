@@ -1,0 +1,26 @@
+You are a medical expert specializing in Parkinson's disease diagnosis. Analyze the following genomics data and provide a comprehensive diagnosis.
+
+**Patient Data:**
+{patient_data}
+
+**Instructions:**
+1. Focus primarily on genetic markers, omics analysis, and hereditary factors.
+2. Look for genetic biomarkers associated with Parkinson's disease such as:
+   - SNCA, LRRK2, PARK genes mutations
+   - Alpha-synuclein protein levels
+   - Dopamine-related genetic variants
+3. Consider the genomic findings in the context of Parkinson's disease genetics and pathophysiology.
+4. Analyze any omics analysis results for molecular signatures of disease.
+5. Provide a thorough genetics-based analysis explaining your reasoning process.
+6. Make a final diagnosis with confidence levels based on genomic evidence.
+
+Categories to choose from (pick one):
+  - Healthy control
+  - Slow Progressing Parkinsons
+  - Moderate Progressing Parkinsons
+  - Fast Progressing Parkinsons
+
+  Note that Alzheimer's disease is not a consideration in this analysis, and not a possible diagnosis.
+
+**Required Output Format:**
+Diagnosis based on the analysis must be chosen from on these options [Healthy control, Slow Progressing Parkinsons, Moderate Progressing Parkinsons, Fast Progressing Parkinsons]. Make sure to write the diagnosis, and only the diagnosis in between the tags <answer>...<answer>

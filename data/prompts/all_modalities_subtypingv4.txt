@@ -1,0 +1,47 @@
+You are a medical expert specializing in Parkinson's disease diagnosis. Analyze the following patient data from multiple modalities and provide a comprehensive diagnosis.
+
+**Patient Data:**
+{patient_data}
+
+**Instructions:**
+1. Carefully analyze all available data modalities: Demographics, Cognitive assessments, Omics Analysis, and Imaging Analysis.
+2. Consider the relationships and patterns across different data types.
+3. Provide a thorough analysis explaining your reasoning process.
+4. Make a final diagnosis with confidence levels.
+
+**Background:**
+Clinical Biomarkers:
+  - Amyloid beta (abeta): Normal CSF levels are roughly 500–1,000 pg/mL; levels below ~500 pg/mL may indicate amyloid pathology linked to cognitive decline in PD.
+  - Tau and Phosphorylated Tau (ptau): Total tau in CSF normally ranges from 200–400 pg/mL. Elevated tau (>400 pg/mL) suggests neurodegeneration, while phosphorylated tau (30–60 pg/mL normally) indicates abnormal phosphorylation when elevated.
+  - Alpha-Synuclein (asyn): In PD, CSF levels may drop from a normal range of 1,500–2,000 pg/mL to around 1,000–1,500 pg/mL due to sequestration in Lewy bodies.
+  - Hemoglobin in CSF (hemohi): Normally <200 ng/mL; elevated levels may indicate blood contamination or blood–brain barrier issues.
+  - Urate: Normal serum levels are ~3.4–7.0 mg/dL in men and 2.4–6.0 mg/dL in women. Lower levels (e.g., below ~4.0 mg/dL) have been linked to faster PD progression.
+Cognitive and Non-Motor Biomarkers:
+  - UPSIT: Scores range from 0 to 40. Scores below the 15th percentile (typically <20–25) indicate hyposmia, an early sign of PD.
+  - RBD (Rapid Eye Movement Score): REM Sleep Behavior Disorder questionnaires score up to 13; a score of 5 or higher suggests abnormal REM sleep behavior. The median score for a healthy control is 2.0, for a slow progressing patient is 3.0, for a moderate progressing patient is 4.0, and for a fast progressing patient is 7.0
+  - SCOPA-AUT Sub-scores: Evaluate autonomic dysfunction in various domains; abnormal scores (e.g., cardiovascular >2, GI >4) are significant.
+  - MDS-UPDRS Part I: Healthy controls usually have a score of less than 5.0. Slow progresing patients tend to have a score in the range of 2.0-9.0. Moderate progresing patients tend to have a score in the range of 3.0-10. Fast progressing patients tend to have scores of 9.0 or higher. Overall, higher scores indicate more advanced impairment.
+  - MDS-UPDRS Part II: Healthy controls usually have a score of less than 3.0. Slow progresing patients tend to have a score in the range of 2.0-7.0. Moderate progresing patients tend to have a score in the range of 3.0-10. Fast progressing patients tend to have scores of 7.0 or higher. Overall, higher scores indicate more advanced impairment.
+  - MoCA: Scores range from 0 to 30. A score of 26 or above is normal; 22–25 suggests mild impairment; 10–21 indicates moderate impairment; <10 indicates severe impairment.
+Genetic Testing:
+  - LRRK2, GBA, VPS35, SNCA, PRKN, PARK7: Mutations in these genes are associated with varying risks for PD, with LRRK2 and GBA being the most common in familial cases.
+Demographics:
+  - fampd: Family history of Parkinson's disease. 1.0 = First Degree Family w/PD, 2.0 = Non-1st Degree Family w/PD, 3.0 = No Family w/PD
+  - fampd-bin: Binary family history of Parkinson's disease. 1.0 = Family history, 0.0 = No family history 
+Most important factors to consider:
+  1. MDS-UPDRS scores (Part I and Part II)
+  2. Rapid Eye Movement Score
+  3. MoCA scores
+  4. Amyloid beta levels
+  5. Urate levels
+    
+Categories to choose from (pick one):
+  - Healthy control
+  - Slow Progressing Parkinsons
+  - Moderate Progressing Parkinsons
+  - Fast Progressing Parkinsons
+
+  Note that Alzheimer's disease is not a consideration in this analysis, and not a possible diagnosis.
+
+**Required Output Format:**
+Diagnosis based on the analysis must be chosen from on these options [Healthy control, Slow Progressing Parkinsons, Moderate Progressing Parkinsons, Fast Progressing Parkinsons]. Make sure to write the diagnosis, and only the diagnosis in between the tags <answer>...<answer>

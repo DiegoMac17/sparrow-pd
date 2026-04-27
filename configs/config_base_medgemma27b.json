@@ -1,0 +1,23 @@
+{
+    "mode": "evaluate_inference",
+    "model_name": "medgemma-27B",
+    "input_dir": "/path/to/sparrow/results/json",
+    "output_dir": "/path/to/sparrow/results/medgemma-27b-text-it_inference_debug_prompts_v2",
+    "prompt_template_name":"all_modalities_subtypingv2.txt",
+    "num_gpus_avail": 8,
+    "gpu_nums": null,
+    "eval": false,
+    "eval_only": true,
+    "test_size": 0.1,
+    "val_size": 0.1,
+    "run_config": {
+      "batch_size": 4,
+      "learning_rate": 1e-6,
+      "epochs": 3
+    },
+    "eval_config": {
+        "batch_size": 4,
+        "max_new_tokens": 2048,
+        "temperature": 0.1
+    }
+  }
